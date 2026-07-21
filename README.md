@@ -1,16 +1,13 @@
-## Hi there 👋
+# Ryan Chen 💻
 
-<!--
-**Bismithblde/Bismithblde** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student at Stony Brook University building high-performance systems, intelligent applications, and polished digital products.
 
-Here are some ideas to get you started:
+Interested in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Systems and backend engineering
+- Applied AI and LLM systems
+- Machine learning
+- UI/UX and interaction design
+
+[Portfolio](https://rychen.dev) ·
+[LinkedIn](https://www.linkedin.com/in/ryan-chen-4b0b23277/)
